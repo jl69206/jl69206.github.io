@@ -1,34 +1,4 @@
-﻿<!DOCTYPE html>
-<html lang="zh-Hant">
-<head>
-    <meta charset="UTF-8">
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-    <title>Personal Academic and Professional Website</title>
-</head>
-<body>
-    <h1>個人專業與研究網站</h1>
-    <h2>Personal Academic and Professional Website</h2>
-
-    <hr>
-
-    <p>GitHub Pages 網站初始化測試。</p>
-    <p>Initialization Test</p>
-
-    <h3>未來網站功能</h3>
-
-    <ul>
-        <li>個人簡介 About</li>
-        <li>教學資源 Teaching</li>
-        <li>學術研究 Research</li>
-        <li>互動式工具 Interactive Tools</li>
-        <li>簡報資源 Presentations</li>
-        <li>開源專案 Projects</li>
-    </ul>
-
-    <hr>
-
-    <p>Version: v0.0.1</p>
-    <p>Initialized: 2026-12-05</p>
-</body>
-</html>
+<!DOCTYPE html>
+<html lang="zh-Hant"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1"><title>個人專業與研究網站</title><style>
+*{box-sizing:border-box}body{margin:0;background:#f4f6fa;color:#203047;font:16px/1.65 system-ui,sans-serif}header{background:#172b46;color:white;padding:48px 24px}header div,main,footer{max-width:1080px;margin:auto}h1{font-size:clamp(28px,5vw,42px);margin:8px 0}header p{color:#dbeafe;margin:0}main{padding:28px 20px}nav,.works{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:16px}nav a,article{background:white;border:1px solid #dce3ec;border-radius:12px;padding:20px}a{color:#174e94}nav a{text-decoration:none;display:block;font-weight:700}nav a span{display:block;font-size:13px;color:#63748a;font-weight:400}nav a:hover,nav a:focus-visible{border-color:#174e94;background:#edf4ff}section{scroll-margin-top:20px;margin:32px 0}h2{font-size:23px}h3{margin:8px 0;font-size:19px}.tag{font-size:13px;color:#52657d}.open{display:inline-block;background:#174e94;color:white;text-decoration:none;padding:9px 16px;border-radius:7px}input{width:100%;padding:12px;border:1px solid #aab8c9;border-radius:8px;font:inherit}footer{padding:24px;color:#52657d;border-top:1px solid #dce3ec;font-size:14px}.pending{color:#63748a} [hidden]{display:none!important}
+</style></head><body><header><div><p>PERSONAL ACADEMIC AND PROFESSIONAL WEBSITE</p><h1>個人專業與研究網站</h1><p>學術研究 · 專業教育 · 人工智慧 · 數位工具</p></div></header><main><h2>網站導覽</h2><nav aria-label="網站導覽"><a href="#about">個人簡介<span>About</span></a><a href="#teaching">教學資源<span>Teaching</span></a><a href="#research">學術研究<span>Research</span></a><a href="#tools">互動式工具<span>Interactive Tools</span></a><a href="#presentations">簡報資源<span>Presentations</span></a><a href="#projects">開源專案<span>Projects</span></a></nav><section><h2>作品搜尋</h2><label for="search">輸入作品名稱或關鍵字</label><input id="search" type="search" placeholder="例如：提示詞、GitHub"/><p id="count" aria-live="polite"></p></section><section id="teaching"><h2>教學資源</h2><div class="works"><article data-work><span class="tag">教學教材 · v1.1</span><h3>簡易網頁發布方式</h3><p>GitHub Pages 純瀏覽器操作，初學者逐步引導。</p><a class="open" href="https://jl69206.github.io/GitHub_Pages_Student_Guide/" target="_blank" rel="noopener noreferrer">開啟教材 ↗</a></article></div></section><section id="tools"><h2>互動式工具</h2><div class="works"><article data-work><span class="tag">人工智慧 · v1.1</span><h3>六變數互動式提示詞產生器</h3><p>六變數結構化輸入與提示詞工程方法。</p><a class="open" href="https://jl69206.github.io/six-variable-prompt-generator/" target="_blank" rel="noopener noreferrer">開啟工具 ↗</a></article></div></section><section id="about"><h2>個人簡介</h2><p class="pending">待補充。</p></section><section id="research"><h2>學術研究</h2><p class="pending">待新增研究成果。</p></section><section id="presentations"><h2>簡報資源</h2><p class="pending">待新增簡報。</p></section><section id="projects"><h2>開源專案</h2><p class="pending">待新增專案。</p></section></main><footer>Version: v0.0.2 · Initialized: 2026-12-05<br>Personal Academic and Professional Website</footer><script>const input=document.getElementById('search'),cards=[...document.querySelectorAll('[data-work]')],count=document.getElementById('count');function filter(){const q=input.value.trim().toLowerCase();let n=0;cards.forEach(c=>{c.hidden=!c.textContent.toLowerCase().includes(q);if(!c.hidden)n++});count.textContent='符合搜尋的作品：'+n+' 項'}input.addEventListener('input',filter);filter();</script></body></html>
